@@ -1,8 +1,8 @@
-# Anti-Template Original Style Matrix
+# Anti-Template Original Style Matrix (v2.0 - 11 Archetypes)
 
-Use this library to prevent repetitive, derivative hooks. Whenever generating 3 opening hooks for a single product, select **3 different archetypes** from the table below. Never reuse the exact same plot structure from a user's previous reference video unless they explicitly ask for a 1:1 structural clone.
+Use this library to prevent repetitive, derivative hooks. Whenever generating 3 opening hooks for a single product, select **3 different archetypes** from the library below. Never reuse the exact same plot structure from a user's previous reference video unless they explicitly ask for a 1:1 structural clone.
 
-## 8 Core High-Retention Opening Archetypes
+## 11 Core High-Retention Opening Archetypes
 
 ### 1. Micro-Object POV Comedy (微观物品拟人奇观流)
 - **Hook Mechanism**: Give everyday objects (coins, keys, dirty mugs, tangled cables, wilted plants) a humorous inner voice or tiny physical rebellion at 0s, then let the product "rescue" or "satisfy" them.
@@ -25,7 +25,7 @@ Use this library to prevent repetitive, derivative hooks. Whenever generating 3 
 ### 4. Absurd Folklore / Concept Grafting (荒诞民俗/概念嫁接反差流)
 - **Hook Mechanism**: Graft a dry, serious product benefit (safety, durability, savings, protection) onto an unexpected, deadpan-serious surreal or folkloric character (e.g., an ancient bookkeeper, a deadpan time-traveler, an over-literal inspector) who delivers a punchline reversal when the product appears.
 - **0-3s Visual/Audio**: Ordinary modern scene disrupted instantly by an out-of-place figure speaking calmly.
-- **Best For**: Safety gear, insurance/protection products, seasonal cultural goods, home essentials.
+- **Best For**: Safety gear, protection products, seasonal cultural goods, home essentials.
 - **Bridge Rule**: Immediately follow the comedy punchline with a 2-second realistic pain-point cut so viewers snap back into buying urgency.
 
 ### 5. Stubborn-to-Converted Domestic / Office Skit (家庭/职场嘴硬反转喜剧流)
@@ -48,6 +48,24 @@ Use this library to prevent repetitive, derivative hooks. Whenever generating 3 
 - **0-3s Visual/Audio**: Natural ambient sound, imperfect handheld framing, candid first sentence.
 - **Best For**: Artisan goods, agricultural produce, seasonal cultural items, heritage crafts, factory-direct items.
 
+### 9. Silent Visual-Metaphor / Dual-Scene Contrast (零对白纯视觉隐喻/双景对比奇观流)
+- **Hook Mechanism**: Tell the entire product benefit in 7-10 seconds with ZERO dialogue, using side-by-side visual contrast and subtle light/aura metaphors (e.g., two adjacent doors in cold rain/mist: left door with cheap item gets battered, right door with the product emits a warm golden aura that repels the storm; or a soft purple fragrance mist drawing every gaze in a cafe).
+- **0-3s Visual/Audio**: Immediate split/dual-subject frame + atmospheric environmental sound -> resonant chime/bell at payoff.
+- **Best For**: Cultural/home-protection items, fragrances, incense pendants, wellness, skincare, decor.
+- **Compliance Advantage**: Zero spoken claims, 100% visual subtext, ultra-high muted retention and ad-review pass rate.
+
+### 10. Surreal High-Dimensional Intruder + Door-Portal Reveal (超现实高维角色闯入+推门换境流)
+- **Hook Mechanism**: At 0s, an ultra-contrasting surreal character (futuristic inspector, stylish silver-haired figure, poised classical beauty) abruptly interrupts the protagonist using a cheap/wrong substitute, swaps in the real product, and pushes open an ordinary door to reveal an aspirational new world (a glowing luxury mansion, a romantic dinner with gifts waiting).
+- **0-3s Visual/Audio**: Shock visual contrast + decisive physical action (ripping/stopping the cheap item) -> jaw-drop spatial reveal.
+- **Best For**: Seasonal cultural items, personal charm/fragrance goods, lifestyle upgrades, home decor.
+- **Audience Appeal**: Maximizes 0-second scroll-stop and emotional fantasy ("臆想空间") without speaking a single banned promise.
+
+### 11. Heartwarming News / Underestimated-to-Vindicated Drama (暖新闻人情改编 / 轻视打脸爽剧流)
+- **Hook Mechanism**: Combine narrative causal craft (`product-story`) with visual efficacy payoffs: either adapt a verified heartwarming human action (lending an umbrella -> leaving an unforgettable scent/token -> finding the person to repay with gifts) OR open with being underestimated/dismissed (e.g., blind date mocking her as too plain) -> putting on the product -> rapid montage of unmistakable positive outcomes (admirers, gifts, bills covered) -> the skeptic witnesses the glow-up in regret -> a bystander whispers "What is that item she's wearing?"
+- **0-3s Visual/Audio**: Sharp emotional sting or intriguing flash-forward ("He searched 7 days using only this scent" / "tables piled with roses and gift boxes").
+- **Best For**: Organic short-video cart (自然流挂车), Qianchuan product-card ads, gifting, jewelry/fragrance, cultural crafts, food/specialty goods.
+- **Conversion Edge**: Feels like a viral mini-drama instead of an ad; drives massive comments asking for links and high silent-cart click-through.
+
 ## Extension Log (For Continuous Iteration)
 
-Append newly verified high-performing archetypes below using the same 4-bullet structure (Hook Mechanism, 0-3s Visual/Audio, Best For, Audience Appeal).
+Append newly verified high-performing archetypes below using the same 4-bullet structure (Hook Mechanism, 0-3s Visual/Audio, Best For, Audience Appeal/Conversion Edge).
